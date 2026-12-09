@@ -2491,5 +2491,14 @@
     "birthday": "7/28",
     "school": "WildHunt",
     "order": 282
+  },
+  {
+    "n": "シミコ",
+    "v": "マジカル",
+    "id": 10155,
+    "icon": "enemyinfo_ch0327",
+    "birthday": "11/30",
+    "school": "Trinity",
+    "order": 283
   }
 ]
