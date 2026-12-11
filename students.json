@@ -363,7 +363,7 @@
     "n": "コタマ",
     "v": "通常",
     "id": 26001,
-    "icon": null,
+    "icon": "enemyinfo_kotama",
     "birthday": "1/5",
     "school": "Millennium",
     "order": 40
@@ -516,7 +516,7 @@
     "n": "アズサ",
     "v": "水着",
     "id": 10021,
-    "icon": null,
+    "icon": "enemyinfo_ch0059",
     "birthday": "12/26",
     "school": "Trinity",
     "order": 57
@@ -525,7 +525,7 @@
     "n": "マシロ",
     "v": "水着",
     "id": 20004,
-    "icon": null,
+    "icon": "enemyinfo_ch0061",
     "birthday": "6/5",
     "school": "Trinity",
     "order": 58
@@ -534,7 +534,7 @@
     "n": "ツルギ",
     "v": "水着",
     "id": 16005,
-    "icon": null,
+    "icon": "enemyinfo_ch0060",
     "birthday": "6/24",
     "school": "Trinity",
     "order": 59
@@ -552,7 +552,7 @@
     "n": "ヒナ",
     "v": "水着",
     "id": 10022,
-    "icon": null,
+    "icon": "enemyinfo_ch0063",
     "birthday": "2/19",
     "school": "Gehenna",
     "order": 61
@@ -561,7 +561,7 @@
     "n": "イオリ",
     "v": "水着",
     "id": 10023,
-    "icon": null,
+    "icon": "enemyinfo_ch0064",
     "birthday": "11/8",
     "school": "Gehenna",
     "order": 62
@@ -579,7 +579,7 @@
     "n": "シロコ",
     "v": "ライディング",
     "id": 10024,
-    "icon": null,
+    "icon": "enemyinfo_ch0065",
     "birthday": "5/16",
     "school": "Abydos",
     "order": 64
@@ -615,7 +615,7 @@
     "n": "ネル",
     "v": "バニーガール",
     "id": 10026,
-    "icon": null,
+    "icon": "enemyinfo_ch0101",
     "birthday": "8/17",
     "school": "Millennium",
     "order": 68
@@ -624,7 +624,7 @@
     "n": "カリン",
     "v": "バニーガール",
     "id": 10027,
-    "icon": null,
+    "icon": "enemyinfo_ch0100",
     "birthday": "2/2",
     "school": "Millennium",
     "order": 69
@@ -633,7 +633,7 @@
     "n": "アスナ",
     "v": "バニーガール",
     "id": 10028,
-    "icon": null,
+    "icon": "enemyinfo_ch0098",
     "birthday": "3/24",
     "school": "Millennium",
     "order": 70
@@ -669,7 +669,7 @@
     "n": "チェリノ",
     "v": "温泉",
     "id": 20009,
-    "icon": null,
+    "icon": "enemyinfo_ch0164",
     "birthday": "10/27",
     "school": "RedWinter",
     "order": 75
@@ -696,7 +696,7 @@
     "n": "ノドカ",
     "v": "温泉",
     "id": 20010,
-    "icon": null,
+    "icon": "enemyinfo_ch0165",
     "birthday": "2/20",
     "school": "RedWinter",
     "order": 78
@@ -705,7 +705,7 @@
     "n": "アル",
     "v": "正月",
     "id": 10031,
-    "icon": null,
+    "icon": "enemyinfo_ch0084",
     "birthday": "3/12",
     "school": "Gehenna",
     "order": 79
@@ -714,7 +714,7 @@
     "n": "ムツキ",
     "v": "正月",
     "id": 10032,
-    "icon": null,
+    "icon": "enemyinfo_ch0085",
     "birthday": "7/29",
     "school": "Gehenna",
     "order": 80
@@ -723,7 +723,7 @@
     "n": "セリカ",
     "v": "正月",
     "id": 20011,
-    "icon": null,
+    "icon": "enemyinfo_ch0090",
     "birthday": "6/25",
     "school": "Abydos",
     "order": 81
@@ -777,7 +777,7 @@
     "n": "ウイ",
     "v": "通常",
     "id": 10035,
-    "icon": null,
+    "icon": "enemyinfo_ch0169",
     "birthday": "4/23",
     "school": "Trinity",
     "order": 87
@@ -849,7 +849,7 @@
     "n": "ミチル",
     "v": "通常",
     "id": 16009,
-    "icon": null,
+    "icon": "enemyinfo_ch0113",
     "birthday": "2/22",
     "school": "Hyakkiyako",
     "order": 95
@@ -858,7 +858,7 @@
     "n": "ツクヨ",
     "v": "通常",
     "id": 10040,
-    "icon": null,
+    "icon": "enemyinfo_ch0114",
     "birthday": "4/5",
     "school": "Hyakkiyako",
     "order": 96
@@ -903,7 +903,7 @@
     "n": "ノノミ",
     "v": "水着",
     "id": 10044,
-    "icon": null,
+    "icon": "enemyinfo_ch0092",
     "birthday": "9/1",
     "school": "Abydos",
     "order": 101
@@ -921,7 +921,7 @@
     "n": "ホシノ",
     "v": "水着",
     "id": 10045,
-    "icon": null,
+    "icon": "enemyinfo_ch0091",
     "birthday": "1/2",
     "school": "Abydos",
     "order": 103
@@ -930,7 +930,7 @@
     "n": "シズコ",
     "v": "水着",
     "id": 26008,
-    "icon": null,
+    "icon": "enemyinfo_ch0180",
     "birthday": "7/7",
     "school": "Hyakkiyako",
     "order": 104
@@ -939,7 +939,7 @@
     "n": "イズナ",
     "v": "水着",
     "id": 10046,
-    "icon": null,
+    "icon": "enemyinfo_ch0179",
     "birthday": "12/16",
     "school": "Hyakkiyako",
     "order": 105
@@ -948,7 +948,7 @@
     "n": "チセ",
     "v": "水着",
     "id": 10047,
-    "icon": null,
+    "icon": "enemyinfo_ch0178",
     "birthday": "7/13",
     "school": "Hyakkiyako",
     "order": 106
@@ -993,7 +993,7 @@
     "n": "ウタハ",
     "v": "応援団",
     "id": 10051,
-    "icon": null,
+    "icon": "enemyinfo_ch0182",
     "birthday": "11/13",
     "school": "Millennium",
     "order": 111
@@ -1011,7 +1011,7 @@
     "n": "ヒビキ",
     "v": "応援団",
     "id": 16010,
-    "icon": null,
+    "icon": "enemyinfo_ch0181",
     "birthday": "4/2",
     "school": "Millennium",
     "order": 113
@@ -1020,7 +1020,7 @@
     "n": "アカネ",
     "v": "バニーガール",
     "id": 20019,
-    "icon": null,
+    "icon": "enemyinfo_ch0099",
     "birthday": "4/1",
     "school": "Millennium",
     "order": 114
@@ -1029,7 +1029,7 @@
     "n": "ユウカ",
     "v": "体操服",
     "id": 10053,
-    "icon": null,
+    "icon": "enemyinfo_ch0184",
     "birthday": "3/14",
     "school": "Millennium",
     "order": 115
@@ -1038,7 +1038,7 @@
     "n": "マリー",
     "v": "体操服",
     "id": 10054,
-    "icon": null,
+    "icon": "enemyinfo_ch0186",
     "birthday": "9/12",
     "school": "Trinity",
     "order": 116
@@ -1047,7 +1047,7 @@
     "n": "ハスミ",
     "v": "体操服",
     "id": 16011,
-    "icon": null,
+    "icon": "enemyinfo_ch0190",
     "birthday": "12/12",
     "school": "Trinity",
     "order": 117
@@ -1074,7 +1074,7 @@
     "n": "セリナ",
     "v": "クリスマス",
     "id": 10056,
-    "icon": null,
+    "icon": "enemyinfo_ch0194",
     "birthday": "1/6",
     "school": "Trinity",
     "order": 120
@@ -1083,7 +1083,7 @@
     "n": "ハナエ",
     "v": "クリスマス",
     "id": 20021,
-    "icon": null,
+    "icon": "enemyinfo_ch0195",
     "birthday": "5/12",
     "school": "Trinity",
     "order": 121
@@ -1092,7 +1092,7 @@
     "n": "ハルナ",
     "v": "正月",
     "id": 10057,
-    "icon": null,
+    "icon": "enemyinfo_ch0191",
     "birthday": "3/1",
     "school": "Gehenna",
     "order": 122
@@ -1101,7 +1101,7 @@
     "n": "フウカ",
     "v": "正月",
     "id": 20022,
-    "icon": null,
+    "icon": "enemyinfo_ch0177",
     "birthday": "4/30",
     "school": "Gehenna",
     "order": 123
@@ -1110,7 +1110,7 @@
     "n": "ジュンコ",
     "v": "正月",
     "id": 16012,
-    "icon": null,
+    "icon": "enemyinfo_ch0192",
     "birthday": "12/27",
     "school": "Gehenna",
     "order": 124
@@ -1119,7 +1119,7 @@
     "n": "ミネ",
     "v": "通常",
     "id": 10058,
-    "icon": null,
+    "icon": "enemyinfo_ch0152",
     "birthday": "11/23",
     "school": "Trinity",
     "order": 125
@@ -1137,7 +1137,7 @@
     "n": "メグ",
     "v": "通常",
     "id": 10060,
-    "icon": "enemyinfo_megu_onsendev_ft",
+    "icon": "enemyinfo_ch0088",
     "birthday": "4/25",
     "school": "Gehenna",
     "order": 127
@@ -1146,7 +1146,7 @@
     "n": "カンナ",
     "v": "通常",
     "id": 20023,
-    "icon": null,
+    "icon": "enemyinfo_ch0170",
     "birthday": "9/7",
     "school": "Valkyrie",
     "order": 128
@@ -1155,7 +1155,7 @@
     "n": "サクラコ",
     "v": "通常",
     "id": 10061,
-    "icon": null,
+    "icon": "enemyinfo_ch0067",
     "birthday": "10/4",
     "school": "Trinity",
     "order": 129
@@ -1164,7 +1164,7 @@
     "n": "トキ",
     "v": "通常",
     "id": 10062,
-    "icon": "enemyinfo_toki_cnc_mg_boss",
+    "icon": "enemyinfo_ch0187",
     "birthday": "8/16",
     "school": "Millennium",
     "order": 130
@@ -1173,7 +1173,7 @@
     "n": "ナギサ",
     "v": "通常",
     "id": 20024,
-    "icon": null,
+    "icon": "enemyinfo_ch0068",
     "birthday": "7/4",
     "school": "Trinity",
     "order": 131
@@ -1191,7 +1191,7 @@
     "n": "カヨコ",
     "v": "正月",
     "id": 10064,
-    "icon": null,
+    "icon": "enemyinfo_ch0086",
     "birthday": "3/17",
     "school": "Gehenna",
     "order": 133
@@ -1200,7 +1200,7 @@
     "n": "ハルカ",
     "v": "正月",
     "id": 20025,
-    "icon": null,
+    "icon": "enemyinfo_ch0087",
     "birthday": "5/13",
     "school": "Gehenna",
     "order": 134
@@ -1209,7 +1209,7 @@
     "n": "カホ",
     "v": "通常",
     "id": 10065,
-    "icon": null,
+    "icon": "enemyinfo_ch0107",
     "birthday": "10/9",
     "school": "Hyakkiyako",
     "order": 135
@@ -1245,7 +1245,7 @@
     "n": "レイサ",
     "v": "通常",
     "id": 10068,
-    "icon": null,
+    "icon": "enemyinfo_ch0167",
     "birthday": "5/31",
     "school": "Trinity",
     "order": 139
@@ -1353,7 +1353,7 @@
     "n": "ミモリ",
     "v": "水着",
     "id": 20029,
-    "icon": null,
+    "icon": "enemyinfo_ch0183",
     "birthday": "3/15",
     "school": "Hyakkiyako",
     "order": 151
@@ -1380,7 +1380,7 @@
     "n": "コトリ",
     "v": "応援団",
     "id": 10076,
-    "icon": null,
+    "icon": "enemyinfo_ch0185",
     "birthday": "12/31",
     "school": "Millennium",
     "order": 154
@@ -1389,7 +1389,7 @@
     "n": "ハルナ",
     "v": "体操服",
     "id": 20030,
-    "icon": null,
+    "icon": "enemyinfo_ch0193",
     "birthday": "3/1",
     "school": "Gehenna",
     "order": 155
@@ -1416,7 +1416,7 @@
     "n": "シグレ",
     "v": "温泉",
     "id": 20031,
-    "icon": null,
+    "icon": "enemyinfo_ch0123",
     "birthday": "1/22",
     "school": "RedWinter",
     "order": 158
